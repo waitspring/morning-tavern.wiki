@@ -1,7 +1,1 @@
-<div align="center">
-<h1 align="center">虚拟机初始化</h1>
-
-![environment](https://img.shields.io/badge/Environment-Aliyun.com-F26B1F)
-![version](https://img.shields.io/badge/Linux_OS-CentOS_7.*-CB1B45)
-
-</div>
+* ### [虚拟机初始化](https://github.com/waitspring/morning-tavern/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%88%9D%E5%A7%8B%E5%8C%96)
