@@ -1,1 +1,1 @@
-* **[虚拟机初始化](https://github.com/waitspring/morning-tavern/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%88%9D%E5%A7%8B%E5%8C%96)**
+* [虚拟机初始化](https://github.com/waitspring/morning-tavern/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%88%9D%E5%A7%8B%E5%8C%96)
