@@ -7,15 +7,17 @@
 
 **一、日志输出工具**
 
-> 日志输出的标准格式为  
-> 2022-08-19 09:07:22.977 INFO demo log string  
-> 2022-08-19 11:12:33.435 WARN demo log string  
-> 2022-08-19 13:29:10.614 ERROR IndentationError: expected an indented block
-
 我们使用 `os` / `logging` 库为基础，制作私有的日志输出工具：
 
 ```python
 class Logger(object):
+    """
+    提供标准的日志输出工具, 日志输出格式为 2022-02-22 22:22:22.222 INFO This is demo output.
+    默认的:
+        * DEBUG 及其以上级别的日志都是有效输出
+        * INFO  及其以上级别的日志输出到日志文件
+        * ERROR 及其以上级别的日志输出到终端
+    """
     output = logging.getLogger()
     output.setLevel(logging.DEBUG)
     formatter = logging.Formatter(fmt='%(asctime)s.%(msecs)03d %(levelname)s %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
