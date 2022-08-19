@@ -1,2 +1,1 @@
-* [Python 工程常用的公共对象](https://github.com/waitspring/morning-tavern/wiki/Python-%E5%B7%A5%E7%A8%8B%E5%B8%B8%E7%94%A8%E7%9A%84%E5%85%AC%E5%85%B1%E5%AF%B9%E8%B1%A1)
 * [虚拟机初始化](https://github.com/waitspring/morning-tavern/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%88%9D%E5%A7%8B%E5%8C%96)
